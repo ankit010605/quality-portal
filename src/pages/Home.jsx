@@ -30,7 +30,7 @@ export default function Home() {
               buttonText="Open Portal"
               onOpen={() =>
                 window.open(
-                  "https://digital-ncr-system.onrender.com/",
+                  "https://internal-ncr-frontend.onrender.com",
                   "_blank"
                 )
               }
